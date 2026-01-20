@@ -119,4 +119,35 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 
+    const ctaSwiper = new Swiper('.Cta-swiper', {
+
+        loop: true,
+        speed: 1200,
+        autoplay: {
+            delay: 1000,
+            disableOnInteraction: false
+        },
+        navigation: {
+            nextEl: '.custom-button-next',
+            prevEl: '.custom-button-prev',
+        }
+    });
+    const linearSwiper = new Swiper(".linear-swiper", {
+        loop: true,
+        slidesPerView: 3,
+        spaceBetween: 20,
+
+
+        speed: 2000,               // controls continuous speed
+        autoplay: {
+            delay: 0,                // NO STOP between transitions
+            disableOnInteraction: false,
+            pauseOnMouseEnter: false,
+        },
+
+        allowTouchMove: true,     // optional: pure autoplay
+    });
+
+
+
 });

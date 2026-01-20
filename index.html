@@ -30,11 +30,11 @@
     <div class="floating-icon fixed bottom-16 right-4 lg:left-4 z-10">
         <div class="flex flex-col gap-4">
             <a href=""
-                class="w-12 h-12 border border-gray-200/80 flex justify-center items-center text-xl rounded-sm hover:scale-110 transition-all ease duration-200 bg-white">
+                class="w-10 h-10 flex justify-center items-center text-xl rounded-sm hover:scale-110 transition-all ease duration-200 bg-green-500 text-white">
                 <i class="fa-brands fa-whatsapp"></i>
             </a>
             <a href=""
-                class="w-12 h-12 border border-gray-200/80 flex justify-center items-center text-xl rounded-sm hover:scale-110 transition-all ease duration-200 bg-white">
+                class="w-10 h-10 flex justify-center items-center text-xl rounded-sm hover:scale-110 transition-all ease duration-200 bg-blue-600 text-white">
                 <i class="fa-solid fa-phone"></i>
             </a>
         </div>
@@ -57,10 +57,11 @@
 
             <!-- DESKTOP NAV -->
             <nav class="hidden lg:flex space-x-8 items-center montserrat tracking-widest">
-                <a href="index.php" class="nav-link text-base transition font-['Libertinus Sans']  scroll  ">Home</a>
-                <a href="#!" class="nav-link text-base transition scroll ">About Us</a>
+                <a href="index.php"
+                    class="nav-link text-base transition font-['Libertinus Sans']  scroll uppercase">Home</a>
+                <a href="#!" class="nav-link text-base transition scroll uppercase">About Us</a>
                 <div class="relative group">
-                    <a href="#!" class="nav-link text-base transition scroll ">Our Categories</a>
+                    <a href="#!" class="nav-link text-base transition scroll uppercase">Our Categories</a>
 
                     <div
                         class="fixed w-full h-auto top-16 mt-2 left-0 bg-white shadow-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-500 ease-in z-1000">
@@ -72,36 +73,36 @@
                                             <img src="./assets/category/kitchen/3.jpg" alt=""
                                                 class="h-full w-full object-cover group-hover:scale-110 transition-all duration-1000 ease">
                                         </div>
-                                        <h4 class="text-lg">Kitchen</h4>
+                                        <h4 class="text-lg uppercase">Kitchen</h4>
                                     </div>
                                     <div>
                                         <div class="mb-3 h-52  w-full overflow-hidden">
                                             <img src="./assets/category/wardrobe/wardrobe2.jpg" alt=""
                                                 class="h-full w-full object-cover group-hover:scale-110 transition-all duration-1000 ease">
                                         </div>
-                                        <h4 class="text-lg">Wardobe</h4>
+                                        <h4 class="text-lg uppercase">Wardobe</h4>
                                     </div>
                                     <div>
                                         <div class="mb-3 h-52  w-full overflow-hidden">
                                             <img src="./assets/category/furniture/furniture2.webp" alt=""
                                                 class="h-full w-full object-cover group-hover:scale-110 transition-all duration-1000 ease">
                                         </div>
-                                        <h4 class="text-lg">furniture</h4>
+                                        <h4 class="text-lg uppercase">furniture</h4>
                                     </div>
                                     <div>
                                         <div class="mb-3 h-52  w-full overflow-hidden">
                                             <img src="./assets/category/doors/door1.jpg" alt=""
                                                 class="h-full w-full object-cover group-hover:scale-110 transition-all duration-1000 ease">
                                         </div>
-                                        <h4 class="text-lg">Doors</h4>
+                                        <h4 class="text-lg uppercase">Doors</h4>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <a href="#!" class="nav-link text-base transition scroll ">Blogs</a>
-                <a href="#!" class="nav-link text-base transition scroll ">Contact
+                <a href="#!" class="nav-link text-base transition scroll uppercase">Blogs</a>
+                <a href="#!" class="nav-link text-base transition scroll uppercase">Contact
                     Us</a>
 
 
@@ -138,13 +139,13 @@
                     style="display: none;">
                     <div class="flex flex-col p-4 space-y-4">
 
-                        <a href="index.html" class="text-base hover:text-[#ce7241]">Home</a>
-                        <a href="#!" class="text-base hover:text-[#ce7241]">About Us</a>
+                        <a href="index.html" class="text-base  uppercase">Home</a>
+                        <a href="#!" class="text-base uppercase">About Us</a>
 
                         <!-- Mobile Submenu Accordion -->
                         <div x-data="{ openSub: false }">
                             <button @click="openSub = !openSub"
-                                class="flex justify-between items-center text-base w-full">
+                                class="flex justify-between items-center text-base w-full uppercase">
                                 Our Categories
                                 <svg :class="{'rotate-180': openSub}" class="w-4 h-4 transform transition-transform"
                                     fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -152,28 +153,28 @@
                                 </svg>
                             </button>
                             <div x-show="openSub" x-transition class="pl-4 mt-2 space-y-2" style="display: none;">
-                                <a href="#!" class="block text-base py-1 hover:text-[#ce7241]">Kitchen</a>
-                                <a href="#!" class="block text-base py-1 hover:text-[#ce7241]">Wardrobe</a>
-                                <a href="#!" class="block text-base py-1 hover:text-[#ce7241]">Furniture</a>
-                                <a href="#!" class="block text-base py-1 hover:text-[#ce7241]">Doors</a>
+                                <a href="#!" class="block text-base py-1 uppercase">Kitchen</a>
+                                <a href="#!" class="block text-base py-1 uppercase">Wardrobe</a>
+                                <a href="#!" class="block text-base py-1 uppercase">Furniture</a>
+                                <a href="#!" class="block text-base py-1 uppercase">Doors</a>
                             </div>
                         </div>
 
-                        <a href="#!" class="text-base hover:text-[#ce7241]">Blogs</a>
-                        <a href="#!" class="text-base hover:text-[#ce7241]">Contact Us</a>
+                        <a href="#!" class="text-base uppercase">Blogs</a>
+                        <a href="#!" class="text-base uppercase">Contact Us</a>
                         <div class="space-y-1 md:space-y-1">
-                            <p
-                                class="block text-base hover:text-[#ce7241] transition-colors none-italic  md:text-left py-1.5 md:py-0">
+                            <p class="block text-base  transition-colors none-italic  md:text-left py-1.5 md:py-0">
                                 <i class="fa-solid fa-location-dot"></i> Lorem ipsum dolor sit amet consectetur
                                 adipisicing elit. Inventore ab placeat aperiam.
                             </p>
                             <p class="block text-base ">
                                 <a href="mailto:"
-                                    class="block text-base hover:text-[#ce7241] transition-colors  md:text-left py-1.5 md:py-0"><i
+                                    class="block text-base  transition-colors  md:text-left py-1.5 md:py-0"><i
                                         class="fa-regular fa-envelope"></i> : info@arcus.com</a>
                             </p>
                             <p class="block text-base"><i class="fa-solid fa-phone"></i> : <a href="tel:"
-                                    class="text-base hover:text-[#ce7241] transition-colors  md:text-left py-1.5 md:py-0">+91 11000 11199</a>
+                                    class="text-base  transition-colors  md:text-left py-1.5 md:py-0">+91 11000
+                                    11199</a>
                             </p>
                         </div>
                         <div class="flex space-x-2 items-center w-full text-gray-800 pb-8">
@@ -195,7 +196,7 @@
             </div>
         </div>
     </header>
-    <main class="relative z-2 bg-white">
+    <main class="relative z-2 bg-white overflow-x-hidden">
         <section class="w-full h-[40vh] lg:h-screen relative bg-white">
 
             <div class="swiper hero-swiper w-full h-full relative">
@@ -327,13 +328,63 @@
                             accusantium officia vel voluptate? Officiis optio harum facilis deserunt nisi totam eius
                             quibusdam explicabo, ad nemo quam similique omnis.</p>
                         <div class="mt-6" data-gsap-item="item">
-                            <a href=""
-                                class="inline-block font-light py-3 px-8 border border-gray-400/40">Discover Our
+                            <a href="" class="inline-block font-light py-3 px-8 border border-gray-400/40">Discover Our
                                 Story</a>
                         </div>
 
                     </div>
                 </div>
+            </div>
+        </section>
+        <section class="w-full py-10 md:py-12 lg:py-16 xl:py-20 2xl:py-24 3xl:py-28 px-2 md:px-4 lg:px-12 xl:px-12  bg-[#f8f5f0]">
+            <div class="mx-auto">
+                <div class="swiper linear-swiper w-full">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="group overflow-hidden h-88" data-gsap-image="image">
+                                <img src="./assets/category/furniture/tv.jpg" alt=""
+                                    class="w-full h-full object-cover group-hover:scale-110 ease transition-all duration-1000">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="group overflow-hidden h-88" data-gsap-image="image">
+                                <img src="./assets/category/furniture/furniture1.jpg" alt=""
+                                    class="w-full h-full object-cover group-hover:scale-110 ease transition-all duration-1000">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="group overflow-hidden h-88" data-gsap-image="image">
+                                <img src="./assets/category/furniture/vanity.jpg" alt=""
+                                    class="w-full h-full object-cover group-hover:scale-110 ease transition-all duration-1000">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="group overflow-hidden h-88" data-gsap-image="image">
+                                <img src="./assets/category/furniture/wall-paneling.jpg" alt=""
+                                    class="w-full h-full object-cover group-hover:scale-110 ease transition-all duration-1000">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="group overflow-hidden h-88" data-gsap-image="image">
+                                <img src="./assets/category/doors/1.jpg" alt=""
+                                    class="w-full h-full object-cover group-hover:scale-110 ease transition-all duration-1000">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="group overflow-hidden h-88" data-gsap-image="image">
+                                <img src="./assets/category/wardrobe/wardorbe1.webp" alt=""
+                                    class="w-full h-full object-cover group-hover:scale-110 ease transition-all duration-1000">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="group overflow-hidden h-88" data-gsap-image="image">
+                                <img src="./assets/category/furniture/dining.jpg" alt=""
+                                    class="w-full h-full object-cover group-hover:scale-110 ease transition-all duration-1000">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
             </div>
         </section>
         <!-- category -->
@@ -368,8 +419,7 @@
                                     sed hic tempore tenetur voluptas, expedita quisquam nihil dolor illo animi debitis.
                                 </p>
                                 <div class="mt-6" data-gsap-item="text-item">
-                                    <a href=""
-                                        class="inline-block font-light py-3 px-8 border border-gray-400/40">Read
+                                    <a href="" class="inline-block font-light py-3 px-8 border border-gray-400/40">Read
                                         More</a>
                                 </div>
                             </div>
@@ -399,8 +449,7 @@
                                     sed hic tempore tenetur voluptas, expedita quisquam nihil dolor illo animi debitis.
                                 </p>
                                 <div class="mt-6" data-gsap-item="text-item">
-                                    <a href=""
-                                        class="inline-block font-light py-3 px-8 border border-gray-400/40">Read
+                                    <a href="" class="inline-block font-light py-3 px-8 border border-gray-400/40">Read
                                         More</a>
                                 </div>
                             </div>
@@ -437,8 +486,7 @@
                                     sed hic tempore tenetur voluptas, expedita quisquam nihil dolor illo animi debitis.
                                 </p>
                                 <div class="mt-6" data-gsap-item="text-item">
-                                    <a href=""
-                                        class="inline-block font-light py-3 px-8 border border-gray-400/40">Read
+                                    <a href="" class="inline-block font-light py-3 px-8 border border-gray-400/40">Read
                                         More</a>
                                 </div>
                             </div>
@@ -468,8 +516,7 @@
                                     sed hic tempore tenetur voluptas, expedita quisquam nihil dolor illo animi debitis.
                                 </p>
                                 <div class="mt-6" data-gsap-item="text-item">
-                                    <a href=""
-                                        class="inline-block font-light py-3 px-8 border border-gray-400/40">Read
+                                    <a href="" class="inline-block font-light py-3 px-8 border border-gray-400/40">Read
                                         More</a>
                                 </div>
                             </div>
@@ -486,7 +533,7 @@
 
             </div>
         </section>
-        <!-- project -->
+        <!-- project bg-[#EDE8D0]-->
         <section
             class="w-full py-10 md:py-12 lg:py-16 xl:py-20 2xl:py-24 3xl:py-28 px-2 md:px-3 lg:px-12 xl:px-12 2xl:px-20 bg-[#f8f5f0]"
             data-gsap-section="project">
@@ -546,7 +593,7 @@
                 </div>
             </div>
         </section>
-        <!-- furniture -->
+        <!-- furniture bg-[#f8f5f0]-->
         <section
             class="w-full py-10 md:py-12 lg:py-16 xl:py-20 2xl:py-24 3xl:py-28 px-2 md:px-4 lg:px-12 2xl:px-20 bg-white"
             data-gsap-section="furniture">
@@ -605,14 +652,43 @@
             </div>
         </section>
         <section
-            class="w-full py-10 md:py-12 lg:py-16 xl:py-20 2xl:py-24 3xl:py-28 px-2 md:px-4 lg:px-12 2xl:px-20 bg-[#f8f5f0] "
+            class="w-full py-10 md:py-12 lg:py-16 xl:py-20 2xl:py-24 3xl:py-28 px-2 md:px-4 lg:px-12 2xl:px-20  bg-[#f8f5f0]"
             data-gsap-section="about">
             <div class="maximum-width mx-auto bg-white py-16 md:p-16">
                 <div class="grid lg:grid-cols-2 gap-8">
-                    <div class="group overflow-hidden" data-gsap-image="image">
-                        <img src="./assets/category/furniture/bedroom.jpg" alt=""
-                            class="w-full h-full object-cover group-hover:scale-110 ease transition-all duration-1000">
+                    <div class="relative overflow-hidden">
+                        <div class="swiper Cta-swiper h-auto w-full">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="group overflow-hidden h-88" data-gsap-image="image">
+                                        <img src="./assets/category/furniture/bedroom.jpg" alt=""
+                                            class="w-full h-full object-cover group-hover:scale-110 ease transition-all duration-1000">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="group overflow-hidden h-88" data-gsap-image="image">
+                                        <img src="./assets/category/furniture/living.jpg" alt=""
+                                            class="w-full h-full object-cover group-hover:scale-110 ease transition-all duration-1000">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="group overflow-hidden h-88" data-gsap-image="image">
+                                        <img src="./assets/category/furniture/furniture2.webp" alt=""
+                                            class="w-full h-full object-cover group-hover:scale-110 ease transition-all duration-1000">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- If we need navigation buttons -->
+                            <div class="custom-button-prev border border-[#111] w-16 h-12 bg-[#111] absolute z-10 top-[45%] left-2 flex justify-center items-center text-2xl text-white group hover:bg-[#111]/80 transition-all duration-200 ease-in">
+                                <i class="fa-solid fa-angles-left group-hover:scale-110 transition-all ease duration-200"></i>
+                            </div>
+                            <div class="custom-button-next border border-[#111] w-16 h-12 bg-[#111] absolute z-10 top-[45%] right-2 flex justify-center items-center text-2xl text-white group hover:bg-[#111]/80 transition-all duration-200 ease-in">
+                                <i class="fa-solid fa-angles-right group-hover:scale-110 transition-all ease duration-200"></i>
+                            </div>
+                        </div>
                     </div>
+                    
                     <div class="px-6" data-gsap-content="text-content">
                         <h2 class="text-3xl xl:text-5xl font-light mb-4" data-gsap-item="item">Lorem, ipsum dolor.</h2>
                         <p class="font-light lg:w-[90%]" data-gsap-item="item">Lorem ipsum dolor sit amet consectetur
@@ -623,8 +699,7 @@
                             elit. Enim quae ipsa
                             doloribus nam placeat nulla rerum.</p>
                         <div class="mt-6" data-gsap-item="item">
-                            <a href=""
-                                class="inline-block font-light py-3 px-8 border border-gray-400/40">Discover Our
+                            <a href="" class="inline-block font-light py-3 px-8 border border-gray-400/40">Discover Our
                                 Story</a>
                         </div>
                     </div>
@@ -632,21 +707,25 @@
             </div>
         </section>
         <!-- CTA -->
-        <section
-            class="w-full h-[50vh] lg:h-screen bg-[#f8f5f0] lg:bg-fixed bg-cover relative" data-gsap-section="cta" style="background-image: url('./assets/banner/banner9.jpg');">
+        <section class="w-full h-[50vh] lg:h-screen bg-[#f8f5f0] lg:bg-fixed bg-cover relative" data-gsap-section="cta"
+            style="background-image: url('./assets/banner/banner9.jpg');">
             <div
-                class="absolute inset-0  py-10 md:py-12 lg:py-16 xl:py-20 2xl:py-24 3xl:py-28 px-2 md:px-4 lg:px-12 2xl:px-20 bg-[#111]/30 flex flex-col justify-center items-center">
-                <small class=" text-base text-white mb-2 small relative inline-block" data-gsap-item="content">Let's Connect</small>
-                <h2 class="text-5xl font-light text-white max-w-5xl mx-auto text-center" data-gsap-item="heading">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h2>
-                <div class="mt-6" data-gsap-item="item">
-                    <a href="" class="inline-block font-light py-3 px-8 text-white bg-[#111]">Get In Touch</a>
+                class="absolute inset-0  py-10 md:py-12 lg:py-16 xl:py-20 2xl:py-24 3xl:py-28 px-2 md:px-4 lg:px-12 2xl:px-20 flex flex-col justify-center items-flex-end">
+                <div class="w-auto max-w-xl flex flex-col bg-white py-20 px-16 relative">
+                    <small class="text-base mb-2 small relative inline-block uppercase" data-gsap-item="content">Let's
+                        Connect</small>
+                    <h2 class="text-4xl font-light max-w-5xl mx-auto" data-gsap-item="heading">Lorem
+                        ipsum dolor sit amet consectetur adipisicing elit.</h2>
+                    <div class="mt-6" data-gsap-item="item">
+                        <a href="" class="inline-block font-light py-3 px-8 text-white bg-[#111]">Get In Touch</a>
+                    </div>
                 </div>
             </div>
         </section>
-        
+
         <!-- why choose us -->
         <section
-            class="w-full py-10 md:py-12 lg:py-16 xl:py-20 2xl:py-24 3xl:py-28 px-2 md:px-3 lg:px-12 xl:px-12 2xl:px-20 bg-white"
+            class="w-full py-10 md:py-12 lg:py-16 xl:py-20 2xl:py-24 3xl:py-28 px-2 md:px-3 lg:px-12 xl:px-12 2xl:px-20 "
             data-gsap-section="why">
             <div class="maximum-width mx-auto">
                 <div class="grid grid-cols-12">
@@ -686,29 +765,29 @@
                         </div>
                     </div>
                 </div>
-                <div class="hidden lg:grid lg:grid-cols-4 my-10" data-gsap-dots="dots">
+                <div class="hidden lg:grid lg:grid-cols-4 my-10 px-3" data-gsap-dots="dots">
                     <div class="relative">
-                        <div class="w-full h-[1px] bg-[#111]">
+                        <div class="w-full h-[1px] bg-[#ccc]">
                             <span
-                                class="w-4 h-4 bg-[#111] inline-block rounded-full absolute z-10 left-[46%] -top-2"></span>
+                                class="w-4 h-4 bg-[#ccc]  inline-block rounded-full absolute z-10 left-[46%] -top-2"></span>
                         </div>
                     </div>
                     <div class="relative">
-                        <div class="w-full h-[1px] bg-[#111]">
+                        <div class="w-full h-[1px] bg-[#ccc]">
                             <span
-                                class="w-4 h-4 bg-[#111] inline-block rounded-full absolute z-10 left-[46%] -top-2"></span>
+                                class="w-4 h-4 bg-[#ccc]  inline-block rounded-full absolute z-10 left-[46%] -top-2"></span>
                         </div>
                     </div>
                     <div class="relative">
-                        <div class="w-full h-[1px] bg-[#111]">
+                        <div class="w-full h-[1px] bg-[#ccc]">
                             <span
-                                class="w-4 h-4 bg-[#111] inline-block rounded-full absolute z-10 left-[46%] -top-2"></span>
+                                class="w-4 h-4 bg-[#ccc]  inline-block rounded-full absolute z-10 left-[46%] -top-2"></span>
                         </div>
                     </div>
                     <div class="relative">
-                        <div class="w-full h-[1px] bg-[#111]">
+                        <div class="w-full h-[1px] bg-[#ccc]">
                             <span
-                                class="w-4 h-4 bg-[#111] inline-block rounded-full absolute z-10 left-[46%] -top-2"></span>
+                                class="w-4 h-4 bg-[#ccc]  inline-block rounded-full absolute z-10 left-[46%] -top-2"></span>
                         </div>
                     </div>
 
@@ -720,9 +799,9 @@
                                 <img src="./assets/icon/why3.png" alt=""
                                     class="w-20 h-20 group-hover:scale-105 transition-all duration-200">
                             </div>
-                            <h3 class="text-xl font-light text-center mb-2">Lorem, ipsum.</h3>
-                            <p class="font-light text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                                Pariatur doloremque quis itaque.</p>
+                            <h3 class="text-xl font-light text-center mb-2 ">Lorem, ipsum.</h3>
+                                <p class="font-light text-center ">Lorem ipsum dolor sit amet consectetur adipisicing
+                                    elit. Pariatur doloremque quis itaque.</p>
                         </div>
                     </div>
                     <div class="px-3 mb-6 lg:mb-0 lg:px-6">
@@ -731,9 +810,9 @@
                                 <img src="./assets/icon/why4.png" alt=""
                                     class="w-20 h-20 group-hover:scale-105 transition-all duration-200">
                             </div>
-                            <h3 class="text-xl font-light text-center mb-2">Lorem, ipsum.</h3>
-                            <p class="font-light text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                                Pariatur doloremque quis itaque.</p>
+                            <h3 class="text-xl font-light text-center mb-2 ">Lorem, ipsum.</h3>
+                                <p class="font-light text-center ">Lorem ipsum dolor sit amet consectetur adipisicing
+                                    elit. Pariatur doloremque quis itaque.</p>
                         </div>
                     </div>
                     <div class="px-3 mb-6 lg:mb-0 lg:px-6">
@@ -742,9 +821,9 @@
                                 <img src="./assets/icon/why5.png" alt=""
                                     class="w-20 h-20 group-hover:scale-105 transition-all duration-200">
                             </div>
-                            <h3 class="text-xl font-light text-center mb-2">Lorem, ipsum.</h3>
-                            <p class="font-light text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                                Pariatur doloremque quis itaque.</p>
+                            <h3 class="text-xl font-light text-center mb-2 ">Lorem, ipsum.</h3>
+                                <p class="font-light text-center ">Lorem ipsum dolor sit amet consectetur adipisicing
+                                    elit. Pariatur doloremque quis itaque.</p>
                         </div>
                     </div>
                     <div class="px-3 mb-6 lg:mb-0 lg:px-6">
@@ -753,9 +832,9 @@
                                 <img src="./assets/icon/why6.png" alt=""
                                     class="w-20 h-20 group-hover:scale-105 transition-all duration-200">
                             </div>
-                            <h3 class="text-xl font-light text-center mb-2">Lorem, ipsum.</h3>
-                            <p class="font-light text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                                Pariatur doloremque quis itaque.</p>
+                            <h3 class="text-xl font-light text-center mb-2 ">Lorem, ipsum.</h3>
+                                <p class="font-light text-center ">Lorem ipsum dolor sit amet consectetur adipisicing
+                                    elit. Pariatur doloremque quis itaque.</p>
                         </div>
                     </div>
 
@@ -849,7 +928,8 @@
         data-gsap-section="footer">
         <div class="maximum-width mx-auto">
             <div class="pb-8  border-b border-gray-400/40 flex flex-col lg:flex-row justify-between lg:items-end">
-                <div class="text-8xl montserrat tracking-widest font-extralight mb-6 lg:mb-0" data-gsap-text="footer-text">
+                <div class="text-8xl montserrat tracking-widest font-extralight mb-6 lg:mb-0"
+                    data-gsap-text="footer-text">
                     Let's Connect
                 </div>
                 <div class="flex lg:justify-center items-end gap-4">
